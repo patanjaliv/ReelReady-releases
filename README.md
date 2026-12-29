@@ -2,7 +2,9 @@
 
 A free video editor for Android, made for Telugu creators: cut and join clips, ready-made frames, music, voice-over, and Telugu subtitles from Telugu, Hindi or English speech. No ads and no watermark.
 
-**[Get the app](https://github.com/patanjaliv/ReelReady-releases/releases/latest)**: open this page on your phone and tap the file that ends in `.apk`.
+**[Get the app](https://github.com/patanjaliv/ReelReady-releases/releases/latest/download/ReelReadyRelease.apk)**: open this on your phone. The link always gives the newest version. To update, open it again and install over the old one; your projects stay.
+
+[What is new in each version](https://github.com/patanjaliv/ReelReady-releases/releases)
 
 - Needs Android 10 or newer.
 - If you have the older ReelReady app, uninstall it first. Its projects cannot be moved.
