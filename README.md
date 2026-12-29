@@ -1,11 +1,11 @@
-# ReelReady Releases
+# Reel Ready Release (RRR)
 
-Download the latest **ReelReady** Android APK from the [Releases](https://github.com/patanjaliv/ReelReady-releases/releases/latest) page.
+A free video editor for Android, made for Telugu creators: cut and join clips, ready-made frames, music, voice-over, and Telugu subtitles from Telugu, Hindi or English speech. No ads and no watermark.
 
-## Highlights (v0.2)
-- CapCut / Instagram Edits–style cinema UI with **8 App Look Themes** (including **Noir Black** & **Studio White**)
-- **Offline Whisper (`whisper.cpp`)** subtitle alignment (`base-q5_1`, `small-q5_1`, `large-v3-turbo-q5_0`) + optional **Google Gemini** conversational Telugu translation
-- **Ramabhadra** Telugu font embedded by default
-- **Draggable Subtitles** + `Top / Mid / Bot` snap presets + decoupled **Templates & Caption Styles**
-- **Brand Logo / Watermark** placement (drag anywhere, `S / M / L`)
-- **Trim & Quick Cut**, **1080p Smart Reframe**, and **`-14 LUFS` Audio Master**
+**[Get the app](https://github.com/patanjaliv/ReelReady-releases/releases/latest)**: open this page on your phone and tap the file that ends in `.apk`.
+
+- Needs Android 10 or newer.
+- If you have the older ReelReady app, uninstall it first. Its projects cannot be moved.
+- This is an early version for testing. Tell us what goes wrong with the "Tell us" button on the first screen.
+
+The release called "Language files" is fetched by the app itself. There is no need to download it.
